@@ -1,0 +1,27 @@
+{
+  "udid": "00008020-001270182692002E",
+  "basic": {
+    "name": "iPhone",
+    "model": "iPhone11,8",
+    "ios": "18.7.8"
+  },
+  "battery": {
+    "BatteryCurrentCapacity": "46",
+    "BatteryIsCharging": "true",
+    "ExternalChargeCapable": "true",
+    "ExternalConnected": "true",
+    "FullyCharged": "false",
+    "GasGaugeCapability": "true",
+    "HasBattery": "true"
+  },
+  "diagnostics": {
+    "gasgauge_error": "",
+    "all_error": ""
+  },
+  "heuristic_judge": {
+    "battery": {
+      "result": "suspect",
+      "reason": "BatteryCurrentCapacity=46"
+    }
+  }
+}
